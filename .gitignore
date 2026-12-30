@@ -22,4 +22,9 @@ models/
 
 # File hệ thống
 .DS_Store
-Thumbs.db
+Thumbs.dbvenv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
