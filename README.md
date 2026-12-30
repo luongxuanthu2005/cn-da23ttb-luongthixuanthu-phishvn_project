@@ -187,3 +187,13 @@ Cập nhật nội dung và tiến độ README khi có thay đổi về mã ngu
 - [HistGradientBoostingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html).
 - [Streamlit documentation](https://docs.streamlit.io/).
 - [Python documentation](https://docs.python.org/3/).
+
+## Tài liệu báo cáo đồ án
+
+- [Báo cáo chuyên ngành (Word)](docs/BaoCaoChuyenNganh.docx)
+- [Báo cáo chuyên ngành (PDF)](docs/BaoCaoChuyenNganh.pdf)
+- [Poster đồ án](docs/Poster_PhishVN.png)
+
+### Poster đồ án chuyên ngành
+
+![Poster PhishVN](docs/Poster_PhishVN.png)
